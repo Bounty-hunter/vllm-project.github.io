@@ -8,6 +8,21 @@ The original assets were copied byte for byte from blog commit
 `1c2582176f54ae7f01711a66f38cd63a74679a4a`. `snapshot-manifest.json` records their
 SHA-256 hashes. Raw observations and historical result flags remain unchanged.
 
+## Hardware identification — December 7 update
+
+The host operator confirmed that the GPU used for these experiments is an
+**NVIDIA H200**. The publication now identifies the hardware accordingly.
+This identification comes from the operator, rather than inference from the
+runtime's device name or capability fields.
+
+The archived diagnostics are preserved as observed: CUDA reported
+`NVIDIA L20X`, capability 9.0 and 139.8 GiB visible memory, while NVML reported
+capability 8.9. Earlier prose left the physical SKU unidentified because only
+those conflicting runtime fields were available. The operator's confirmation
+supersedes that uncertainty; it does not change any measured timings, memory
+values, numerical results, raw JSON or hashes. No experiment was rerun for this
+identification update.
+
 - [Methods and commands](assets/figures/mixfusion/reproduce/README.md)
 - [Fixed additional protocol](assets/figures/mixfusion/reproduce/extended-protocol.md)
 - [Original article and historical interpretations](article-at-measurement.md)
