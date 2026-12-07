@@ -1,0 +1,22 @@
+From /data/dyy/codex-runs/mixfusion-blog-build-20261207/mixfusion-blog-rev2.bundle
+ * branch            HEAD       -> FETCH_HEAD
+Previous HEAD position was 43bfdab Refine MixFusion early-results framing and separate evidence archive
+HEAD is now at 9f98a65 Clarify shared MixFusion framework and current Qwen-Image adaptation
+9f98a65b9ecae30d69ac752a3c0ee6212a6971ee
+ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]
+4.1.1
+jekyll 3.10.0
+Checked 185 blog post(s) for required summary and hero image metadata.
+Configuration file: /data/dyy/codex-runs/mixfusion-blog-build-20261207/site/_config.yml
+To use retry middleware with Faraday v2.0+, install `faraday-retry` gem
+            Source: /data/dyy/codex-runs/mixfusion-blog-build-20261207/site
+       Destination: /data/dyy/codex-runs/mixfusion-blog-build-20261207/site/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating...
+      Remote Theme: Using theme jekyll/minima
+   GitHub Metadata: No GitHub API authentication could be found. Some fields may be missing or have incorrect data.
+              GFMA: Converted admonitions in 27 file(s).
+       Jekyll Feed: Generating feed for posts
+              GFMA: Injecting admonition CSS in 27 page(s).
+                    done in 38.974 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.
