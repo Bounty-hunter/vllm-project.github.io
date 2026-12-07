@@ -1,0 +1,14 @@
+{
+  "result": "passed",
+  "source_blog_head": "dfc81373c9d6ff18558e616f9f70329eb0713e73",
+  "numeric_tables": 14,
+  "body_figures": 7,
+  "external_link_occurrences": 33,
+  "checks": [
+    "table rows, columns and all displayed numbers match English",
+    "bash and Python examples match exactly",
+    "external links and section counts match",
+    "all PNGs decode",
+    "all six SVG geometries unchanged"
+  ]
+}
