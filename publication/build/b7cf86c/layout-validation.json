@@ -1,0 +1,85 @@
+{
+  "head": "b7cf86c63f7dfdda38f089672e38334aa2af083e",
+  "scope": "Exact Jekyll HTML/CSS/assets; local server mounts generated base path. External analytics and icon CDN are stubbed. This is not the vllm.ai Vercel renderer.",
+  "checks": [
+    {
+      "label": "desktop",
+      "pageOverflow": false,
+      "author": "Yunyang Deng",
+      "date": "2026-12-07T00:00:00+08:00",
+      "title": "MixFusion in vLLM-Omni: Early Results for Mixed-Resolution Batching | vLLM Blog",
+      "figureCount": 7,
+      "allImagesLoaded": true,
+      "tables": 14,
+      "stylesheetLoaded": true,
+      "badAnchors": [],
+      "overflowElements": [],
+      "errors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "label": "mobile",
+      "pageOverflow": false,
+      "author": "Yunyang Deng",
+      "date": "2026-12-07T00:00:00+08:00",
+      "title": "MixFusion in vLLM-Omni: Early Results for Mixed-Resolution Batching | vLLM Blog",
+      "figureCount": 7,
+      "allImagesLoaded": true,
+      "tables": 14,
+      "stylesheetLoaded": true,
+      "badAnchors": [],
+      "overflowElements": [
+        {
+          "tag": "CODE",
+          "text": "vllm serve Qwen/Qwen-Image --omni --port 8091 \\\n  --enable-mixfusion \\"
+        },
+        {
+          "tag": "SPAN",
+          "text": "\\"
+        },
+        {
+          "tag": "THEAD",
+          "text": "\n    \n      Sample\n      Output H×W\n      Image-token grid\n      Image"
+        },
+        {
+          "tag": "TR",
+          "text": "\n      Sample\n      Output H×W\n      Image-token grid\n      Image toke"
+        },
+        {
+          "tag": "TH",
+          "text": "Image tokens"
+        },
+        {
+          "tag": "TBODY",
+          "text": "\n    \n      A\n      1024×1024\n      64×64\n      4096\n    \n    \n      B"
+        },
+        {
+          "tag": "TR",
+          "text": "\n      A\n      1024×1024\n      64×64\n      4096\n    "
+        },
+        {
+          "tag": "TD",
+          "text": "4096"
+        },
+        {
+          "tag": "TR",
+          "text": "\n      B\n      1024×768\n      64×48\n      3072\n    "
+        },
+        {
+          "tag": "TD",
+          "text": "3072"
+        },
+        {
+          "tag": "TR",
+          "text": "\n      C\n      768×1024\n      48×64\n      3072\n    "
+        },
+        {
+          "tag": "TD",
+          "text": "3072"
+        }
+      ],
+      "errors": [],
+      "failedLocalRequests": []
+    }
+  ]
+}

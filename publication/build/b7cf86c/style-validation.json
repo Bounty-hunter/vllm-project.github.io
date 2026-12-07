@@ -1,0 +1,8 @@
+{
+  "result": "passed",
+  "unchanged_tables": 14,
+  "unchanged_code_and_formula_blocks": 6,
+  "external_links_preserved": 33,
+  "chart_geometry_unchanged": 3,
+  "hardware_source": "H200 confirmed by host operator; original diagnostics retained in archive"
+}
