@@ -1,0 +1,36 @@
+{
+  "en": {
+    "tables_preserved": 14,
+    "body_figures": 7,
+    "external_link_occurrences": 33,
+    "anchors": 13,
+    "main_headings": [
+      "TL;DR",
+      "Why mixed resolutions split the batch",
+      "How three images share a denoising step",
+      "Which requests can share a step?",
+      "A shared runtime with model-specific boundaries",
+      "What the experiments show",
+      "Trying MixFusion in a service",
+      "Implementation and measurement notes",
+      "Related work"
+    ]
+  },
+  "zh": {
+    "tables_preserved": 14,
+    "body_figures": 7,
+    "external_link_occurrences": 33,
+    "anchors": 13,
+    "main_headings": [
+      "核心结论",
+      "不同分辨率为什么会拆散批次？",
+      "三张图如何共享一个去噪步",
+      "哪些请求能一起执行？",
+      "公共框架与模型适配如何分工",
+      "实验回答了哪些问题？",
+      "如何在自己的服务中试用",
+      "实现与测量细节",
+      "相关工作"
+    ]
+  }
+}

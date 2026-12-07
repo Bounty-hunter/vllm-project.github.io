@@ -1,0 +1,22 @@
+{
+  "result": "passed",
+  "documents": {
+    "en": {
+      "tables_preserved": 14,
+      "external_link_occurrences_preserved": 33,
+      "runnable_examples_preserved": 2,
+      "internal_anchors": 13,
+      "worked_example_arithmetic": "passed"
+    },
+    "zh": {
+      "tables_preserved": 14,
+      "external_link_occurrences_preserved": 33,
+      "runnable_examples_preserved": 2,
+      "internal_anchors": 13,
+      "worked_example_arithmetic": "passed"
+    }
+  },
+  "base_head": "b7cf86c63f7dfdda38f089672e38334aa2af083e",
+  "blog_head": "0637fc87618ee53cb49cf32fe97aca3bb495fb0d",
+  "scope": "Editorial revision only; original measurements unchanged and no GPU reruns."
+}

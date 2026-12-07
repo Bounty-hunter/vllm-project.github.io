@@ -1,0 +1,20 @@
+[
+  {
+    "label": "desktop",
+    "overflow": false,
+    "figures": 7,
+    "imagesLoaded": true,
+    "tables": 14,
+    "badAnchors": [],
+    "errors": []
+  },
+  {
+    "label": "mobile",
+    "overflow": false,
+    "figures": 7,
+    "imagesLoaded": true,
+    "tables": 14,
+    "badAnchors": [],
+    "errors": []
+  }
+]
