@@ -1,0 +1,33 @@
+{
+  "base": "5010b2db945a06f14459ba7a305132a6bcbe18ff",
+  "head": "e38fb758eff5f02dccccc808acb7b5b6f31e6155",
+  "documents": {
+    "en": {
+      "original_tables_preserved": 16,
+      "main_tables": 7,
+      "notes_tables": 10,
+      "original_external_urls_preserved": 31,
+      "old_words_whitespace": 8753,
+      "main_words_whitespace": 3888,
+      "old_headings": 39,
+      "main_headings": 15,
+      "main_figures": 7,
+      "notes_figures": 2
+    },
+    "zh": {
+      "original_tables_preserved": 16,
+      "main_tables": 7,
+      "notes_tables": 10,
+      "original_external_urls_preserved": 31,
+      "old_words_whitespace": 2802,
+      "main_words_whitespace": 1307,
+      "old_headings": 39,
+      "main_headings": 15,
+      "main_figures": 7,
+      "notes_figures": 2
+    }
+  },
+  "data_package_sha256": "f8f2505e4097c145af2d08bc3db58a970883a58923dd730d305cb3d6221f3570",
+  "result": "passed",
+  "scope": "Editorial reorganization. All original tables, pinned URLs, runnable examples, figures, measurement bytes and Related work preserved across main article and notes. No GPU reruns."
+}

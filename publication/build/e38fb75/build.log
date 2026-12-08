@@ -1,0 +1,23 @@
+From /data/dyy/codex-runs/mixfusion-blog-build-20261207/mixfusion-blog-rev2.bundle
+ * branch            HEAD       -> FETCH_HEAD
+Previous HEAD position was 5010b2d Credit all four MixFusion blog authors
+HEAD is now at e38fb75 Refocus MixFusion article on results and serving tradeoffs
+e38fb758eff5f02dccccc808acb7b5b6f31e6155
+ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]
+4.1.1
+jekyll 3.10.0
+Checked 185 blog post(s) for required summary and hero image metadata.
+Configuration file: /data/dyy/codex-runs/mixfusion-blog-build-20261207/site/_config.yml
+To use retry middleware with Faraday v2.0+, install `faraday-retry` gem
+            Source: /data/dyy/codex-runs/mixfusion-blog-build-20261207/site
+       Destination: /data/dyy/codex-runs/mixfusion-blog-build-20261207/site/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating...
+      Remote Theme: Using theme jekyll/minima
+   GitHub Metadata: No GitHub API authentication could be found. Some fields may be missing or have incorrect data.
+   GitHub Metadata: GET https://api.github.com/repos/vllm-project/vllm-project.github.io/pages: 403 - API rate limit exceeded for 47.82.163.12. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.) // See: https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting
+              GFMA: Converted admonitions in 28 file(s).
+       Jekyll Feed: Generating feed for posts
+              GFMA: Injecting admonition CSS in 28 page(s).
+                    done in 35.466 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.

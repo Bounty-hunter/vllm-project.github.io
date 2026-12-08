@@ -1,0 +1,42 @@
+[
+  {
+    "lang": "en",
+    "view": "desktop",
+    "overflow": false,
+    "figures": 2,
+    "tables": 10,
+    "imagesLoaded": true,
+    "badAnchors": [],
+    "errors": []
+  },
+  {
+    "lang": "en",
+    "view": "mobile",
+    "overflow": false,
+    "figures": 2,
+    "tables": 10,
+    "imagesLoaded": true,
+    "badAnchors": [],
+    "errors": []
+  },
+  {
+    "lang": "zh",
+    "view": "desktop",
+    "overflow": false,
+    "figures": 2,
+    "tables": 10,
+    "imagesLoaded": true,
+    "badAnchors": [],
+    "errors": []
+  },
+  {
+    "lang": "zh",
+    "view": "mobile",
+    "overflow": false,
+    "figures": 2,
+    "tables": 10,
+    "imagesLoaded": true,
+    "badAnchors": [],
+    "errors": []
+  }
+]
