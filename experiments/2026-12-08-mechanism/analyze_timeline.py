@@ -51,6 +51,33 @@ def self_check():
     assert complement([(-2,2),(5,12)],0,10)==[(2,5)]
     assert complement([],0,10)==[(0,10)]
     assert intersect([(0,4),(5,9)],[(2,6)])==[(2,4),(5,6)]
+    matched=submission_gaps([(1,7)],[{'start':7,'end':9,'correlationId':1}],
+                            [{'start':4,'end':5,'correlationId':1}])
+    assert matched=={'before_next_submission_ms':3e-6,'inside_next_submission_ms':1e-6,
+                     'after_next_submission_ms':2e-6,'unmatched_ms':0}
+
+
+def submission_gaps(gaps,activity,apis):
+    by_start=defaultdict(list); by_correlation=defaultdict(list)
+    for r in activity: by_start[r['start']].append(r)
+    for r in apis: by_correlation[r.get('correlationId')].append(r)
+    result={'before_next_submission_ns':0,'inside_next_submission_ns':0,'after_next_submission_ns':0,'unmatched_ns':0}
+    for a,b in gaps:
+        candidates=[api for event in by_start.get(b,[]) for api in by_correlation.get(event.get('correlationId'),[]) if api['start']<=b]
+        if not candidates:
+            result['unmatched_ns']+=b-a
+            continue
+        # Earliest matching submission is conservative if equal-start events overlap.
+        api=min(candidates,key=lambda x:x['start'])
+        before=max(0,min(b,api['start'])-a)
+        during=max(0,min(b,api['end'])-max(a,api['start']))
+        after=max(0,b-max(a,api['end']))
+        assert before+during+after==b-a
+        result['before_next_submission_ns']+=before
+        result['inside_next_submission_ns']+=during
+        result['after_next_submission_ns']+=after
+    assert sum(result.values())==duration(gaps)
+    return {k.replace('_ns','_ms'):v/1e6 for k,v in result.items()}
 
 
 def analyze(path):
@@ -88,6 +115,7 @@ def analyze(path):
         gpu=union((max(lo,r['start']),min(hi,r['end'])) for r in ks+ms)
         gaps=complement(gpu,lo,hi)
         interior=complement(gpu,gpu[0][0],gpu[-1][1])
+        submission=submission_gaps(interior,ks+ms,aa)
         sync=[(max(lo,r['start']),min(hi,r['end'])) for r in aa if 'Synchronize' in r['label']]
         launch=[r for r in aa if 'Launch' in r['label']]
         launch_intervals=[(max(lo,r['start']),min(hi,r['end'])) for r in launch]
@@ -111,6 +139,7 @@ def analyze(path):
            'gap_outside_cuda_api_ms':(duration(gaps)-duration(intersect(gaps,api_intervals)))/1e6,
            'launch_api_calls':len(launch),'runtime_api_counts':dict(Counter(r['label'] for r in aa)),
            'module_calls':dict(mod),'top_kernel_groups':sorted(groups.items(),key=lambda x:-x[1]['sum_ms'])[:12],
+           'interior_gap_submission_attribution':submission,
            'longest_gaps':[{'start_ms':(a-lo)/1e6,'duration_ms':(b-a)/1e6,
                  'overlapping_apis':sorted({r['label'] for r in aa if r['start']<b and r['end']>a})}
                  for a,b in sorted(gaps,key=lambda ab:ab[1]-ab[0],reverse=True)[:12]],
@@ -124,6 +153,9 @@ def analyze(path):
         rows=[r for r in output if r['range'].startswith('full_step|'+mode+'|')]
         assert len(rows)==3
         medians[mode]={k:statistics.median(r[k] for r in rows) for k in keys}
+    for mode in medians:
+        rows=[r for r in output if r['range'].startswith('full_step|'+mode+'|')]
+        medians[mode]['before_next_submission_ms']=statistics.median(r['interior_gap_submission_attribution']['before_next_submission_ms'] for r in rows)
     return {'sqlite_sha256':hashlib.sha256(Path(path).read_bytes()).hexdigest(),
        'scope':'Nsight diagnostic only; CUDA activity of the traced process. Gaps are not automatically launch overhead. Medians are computed independently and need not sum.',
        'full_step_medians':medians,'ranges':output,'table_schemas':{t:[dict(r) for r in db.execute(f'PRAGMA table_info("{t}")')]

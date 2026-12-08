@@ -122,7 +122,8 @@
       "trailing_host_ms": 0.01979,
       "sync_api_union_ms": 52.413112,
       "gap_overlapping_sync_api_ms": 1.541306,
-      "launch_api_calls": 17116
+      "launch_api_calls": 17116,
+      "before_next_submission_ms": 155.559568
     },
     "mixfusion": {
       "wall_ms": 692.140703,
@@ -135,7 +136,8 @@
       "trailing_host_ms": 0.035341,
       "sync_api_union_ms": 95.201832,
       "gap_overlapping_sync_api_ms": 1.754523,
-      "launch_api_calls": 6982
+      "launch_api_calls": 6982,
+      "before_next_submission_ms": 4.516828
     }
   }
 }
