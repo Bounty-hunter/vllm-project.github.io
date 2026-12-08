@@ -1,0 +1,23 @@
+{
+  "blog_head": "b6628d7f4888327ed38cd3a75b23372fa2e5a969",
+  "baseline": "d5f150212f6bfe2d9500f4b46cdc182e66006293",
+  "original_figures_preserved_byte_for_byte": 8,
+  "document": {
+    "tables_preserved": 14,
+    "total_tables": 16,
+    "external_link_occurrences_preserved": 33,
+    "runnable_examples_preserved": 2,
+    "internal_anchors": 16,
+    "worked_example_arithmetic": "passed"
+  },
+  "data_package": {
+    "files": 32,
+    "bytes": 4707593,
+    "sha256": "4699cb10788a611d964a07d6cc7ceba13332d72c4516518cdbe3e66574d8aaed",
+    "original_json_and_protocol_files_preserved": 21,
+    "all_sha256_entries_verified": true,
+    "executable_files": false
+  },
+  "experiment_evidence": "41f66e4388bdf8a0adc573d08b3bdc63d88ea14a",
+  "result": "passed"
+}
