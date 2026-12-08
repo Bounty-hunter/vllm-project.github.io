@@ -1,0 +1,13 @@
+{
+  "source_sha256": "6b2ecd75536f0d814c814a3d1689eae4afce23286dd2de38f5a8509ed810c6eb",
+  "export_sha256": "538bd1f1c35822c9d2eae19ac3ce21763616ae2e1e87c5000395833b89672a7c",
+  "retained_tables": {
+    "NVTX_EVENTS": 5444,
+    "CUPTI_ACTIVITY_KIND_KERNEL": 75052,
+    "CUPTI_ACTIVITY_KIND_MEMCPY": 356,
+    "CUPTI_ACTIVITY_KIND_MEMSET": 6132,
+    "CUPTI_ACTIVITY_KIND_RUNTIME": 179325
+  },
+  "retained_strings": 198,
+  "scope": "Exact original CUDA activity rows and selected experiment NVTX ranges; no process/environment metadata. Used name IDs only."
+}

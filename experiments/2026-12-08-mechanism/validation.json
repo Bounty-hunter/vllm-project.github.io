@@ -1,0 +1,13 @@
+{
+  "result": "passed",
+  "interval_union_checks": "overlap, clipping, empty intervals and intersections",
+  "activity_export_preserves_all_analyzed_ranges": true,
+  "unprofiled_and_trace_input_states_match": true,
+  "block_0_weight_hashes_match_between_processes": true,
+  "initial_latents_match_original_blog_experiment": true,
+  "all_inputs_unchanged_after_benchmark": true,
+  "graph_samples_per_shape_per_mode": 20,
+  "full_step_pairs": 12,
+  "trace_pairs": 3,
+  "original_nsys_report_sha256": "63320e181484efbcb81b7b7d1d67e74d86049de122aecbc9070cbe817e99852e"
+}

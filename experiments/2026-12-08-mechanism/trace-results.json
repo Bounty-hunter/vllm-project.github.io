@@ -1,0 +1,290 @@
+{
+  "phase": "trace",
+  "environment": {
+    "source_sha": "f56cd7103dfbded4c39e1ffb5404b484fed376fa",
+    "torch": "2.14.0+cu130",
+    "cuda": "13.0",
+    "python": "3.12.13",
+    "device": "NVIDIA L20X",
+    "device_capability": [
+      9,
+      0
+    ],
+    "memory_total_bytes": 150121283584,
+    "dtype": "bfloat16",
+    "backend": "FLASH_ATTN",
+    "tp": 1,
+    "eager": true,
+    "true_cfg_scale": 4.0,
+    "steps": 20,
+    "timing_scope": "synchronized wall clock, InputBatch construction + driver + CFG DiT forwards; excludes prompt encoding, scheduler update, VAE, HTTP and queueing",
+    "checkpoint_config_sha256": "1bd1ef23f159b4eb3c894eaecc2ac2b9ab5ad31ca1bf8ecc0b0f71081f0730b5",
+    "vllm": "0.33.0",
+    "diagnostic_disable_joint_qk_fusion": false,
+    "diagnostic_dense_singletons": false,
+    "review_controls": false,
+    "extended": "mechanism",
+    "cudnn": 92400,
+    "parameter_dtypes": {
+      "transformer": "torch.bfloat16",
+      "text_encoder": "torch.bfloat16",
+      "vae": "torch.bfloat16"
+    }
+  },
+  "protocol": "protocol.md",
+  "cuda_visible_devices": "0",
+  "telemetry_before": "0, GPU-006eb78c-23cb-f37d-eb7c-0ccb578b8f11, NVIDIA L20X, 54419 MiB, 0 %, 1980 MHz, 3201 MHz, 41, 128.89 W\n1, GPU-76ec3aee-7fec-b98c-562a-7697a4be04c7, NVIDIA L20X, 128133 MiB, 0 %, 1980 MHz, 3201 MHz, 43, 135.32 W\n2, GPU-cbf66259-f4ab-0ede-1811-82037dde5924, NVIDIA L20X, 32709 MiB, 72 %, 1980 MHz, 3201 MHz, 53, 523.25 W\n3, GPU-c2bead55-8621-7076-336f-43e4722b6a57, NVIDIA L20X, 14963 MiB, 100 %, 1980 MHz, 3201 MHz, 49, 507.53 W\n4, GPU-3e893502-9769-d3ff-450d-2033b31bb63e, NVIDIA L20X, 15085 MiB, 100 %, 1980 MHz, 3201 MHz, 48, 510.38 W\n5, GPU-74686e20-1b86-e2b5-32e3-cee14db6d96c, NVIDIA L20X, 82728 MiB, 37 %, 1980 MHz, 3201 MHz, 41, 279.72 W\n6, GPU-46890c79-bf10-5b49-3d4a-a6b78f956122, NVIDIA L20X, 48605 MiB, 0 %, 1980 MHz, 3201 MHz, 34, 125.25 W\n7, GPU-0e488755-d8ed-b688-81e7-8e377dc10fd5, NVIDIA L20X, 15083 MiB, 99 %, 1980 MHz, 3201 MHz, 49, 503.45 W\n",
+  "operators": [
+    {
+      "operator": "qkv",
+      "scale": "1_16",
+      "lengths": [
+        64,
+        192,
+        192,
+        256
+      ],
+      "total_tokens": 704,
+      "chunk_tokens": 64,
+      "gemm_flops": 39862665216,
+      "input_sha256": "1d6c1039f77a5e7f3033afe13f3b68642adda467232aade1b6f7a9d5b11df85b",
+      "timings": {},
+      "output_difference": {
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_rmse": 0.0
+      }
+    },
+    {
+      "operator": "mlp",
+      "scale": "1_16",
+      "lengths": [
+        64,
+        192,
+        192,
+        256
+      ],
+      "total_tokens": 704,
+      "chunk_tokens": 64,
+      "gemm_flops": 106300440576,
+      "input_sha256": "1d6c1039f77a5e7f3033afe13f3b68642adda467232aade1b6f7a9d5b11df85b",
+      "timings": {},
+      "output_difference": {
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_rmse": 0.0
+      }
+    },
+    {
+      "operator": "qkv",
+      "scale": "1_4",
+      "lengths": [
+        256,
+        768,
+        768,
+        1024
+      ],
+      "total_tokens": 2816,
+      "chunk_tokens": 256,
+      "gemm_flops": 159450660864,
+      "input_sha256": "7c294bd06f47c5790a48bd87599054503588715aa538754efcf61a74f42b9729",
+      "timings": {},
+      "output_difference": {
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_rmse": 0.0
+      }
+    },
+    {
+      "operator": "mlp",
+      "scale": "1_4",
+      "lengths": [
+        256,
+        768,
+        768,
+        1024
+      ],
+      "total_tokens": 2816,
+      "chunk_tokens": 256,
+      "gemm_flops": 425201762304,
+      "input_sha256": "7c294bd06f47c5790a48bd87599054503588715aa538754efcf61a74f42b9729",
+      "timings": {},
+      "output_difference": {
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_rmse": 0.0
+      }
+    },
+    {
+      "operator": "qkv",
+      "scale": "1",
+      "lengths": [
+        1024,
+        3072,
+        3072,
+        4096
+      ],
+      "total_tokens": 11264,
+      "chunk_tokens": 1024,
+      "gemm_flops": 637802643456,
+      "input_sha256": "7e5241ad73189d22f4b9b2d979834e610c996b31728a1e323e83086f827d6eba",
+      "timings": {},
+      "output_difference": {
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_rmse": 0.0
+      }
+    },
+    {
+      "operator": "mlp",
+      "scale": "1",
+      "lengths": [
+        1024,
+        3072,
+        3072,
+        4096
+      ],
+      "total_tokens": 11264,
+      "chunk_tokens": 1024,
+      "gemm_flops": 1700807049216,
+      "input_sha256": "7e5241ad73189d22f4b9b2d979834e610c996b31728a1e323e83086f827d6eba",
+      "timings": {},
+      "output_difference": {
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_rmse": 0.0
+      }
+    },
+    {
+      "operator": "qkv",
+      "scale": "2",
+      "lengths": [
+        2048,
+        6144,
+        6144,
+        8192
+      ],
+      "total_tokens": 22528,
+      "chunk_tokens": 2048,
+      "gemm_flops": 1275605286912,
+      "input_sha256": "f9f49fbe22e8f224210e665c4bd006a3e940a7fa250cd5d09b4858578512e598",
+      "timings": {},
+      "output_difference": {
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_rmse": 0.0
+      }
+    },
+    {
+      "operator": "mlp",
+      "scale": "2",
+      "lengths": [
+        2048,
+        6144,
+        6144,
+        8192
+      ],
+      "total_tokens": 22528,
+      "chunk_tokens": 2048,
+      "gemm_flops": 3401614098432,
+      "input_sha256": "f9f49fbe22e8f224210e665c4bd006a3e940a7fa250cd5d09b4858578512e598",
+      "timings": {},
+      "output_difference": {
+        "max_abs": 0.0,
+        "rmse": 0.0,
+        "relative_rmse": 0.0
+      }
+    }
+  ],
+  "state": {
+    "shapes": [
+      [
+        512,
+        512
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "image_tokens": [
+      1024,
+      3072,
+      3072,
+      4096
+    ],
+    "initial_latent_sha256": [
+      "98d429091cfdc43abd6633500a565479c0459301d8ef44927d1d079cfdbc5d34",
+      "e3d7f9eec169eb680d2bdcee7b432a757d75548b92649f7f962e743a726d2d1e",
+      "cc4e018fa3d269bfffa2b68df783c086911461c3ecf14506af7056d5a9b806ce",
+      "4473c7182c2f496f7c52def12a994ee9bc8c7e0e90e485deb7ae220d183fddf4"
+    ],
+    "text_lengths": [
+      18,
+      23,
+      19,
+      24
+    ],
+    "negative_text_lengths": [
+      12,
+      12,
+      12,
+      12
+    ]
+  },
+  "operator_scope": {
+    "block": 0,
+    "hidden_dim": 3072,
+    "synthetic_input_seed": 6711,
+    "packing_timed": false,
+    "graph_repetitions": 4,
+    "graph_scope": "isolated operator only; full pipeline CUDA Graph support is not implied",
+    "flops": "2 * total_tokens * sum(two-dimensional weight elements); excludes activation/bias FLOPs"
+  },
+  "operator_weights": {
+    "qkv": [
+      {
+        "name": "weight",
+        "shape": [
+          9216,
+          3072
+        ],
+        "sha256": "644a0463088cbb802e54be8ff604b7c3c4a17daa1f8fdc145faee9810f96b1aa"
+      }
+    ],
+    "mlp": [
+      {
+        "name": "net.0.proj.weight",
+        "shape": [
+          12288,
+          3072
+        ],
+        "sha256": "7b644c35ec93155f73b26ef972c1b56f13e9d428af8443e54019b941975ef5cd"
+      },
+      {
+        "name": "net.2.weight",
+        "shape": [
+          3072,
+          12288
+        ],
+        "sha256": "91379ef58e57184ef66160a8d7a3fccfb35f0d46fb6102c11f8209a154e465a5"
+      }
+    ]
+  },
+  "final_latent_sha256": [
+    "98d429091cfdc43abd6633500a565479c0459301d8ef44927d1d079cfdbc5d34",
+    "e3d7f9eec169eb680d2bdcee7b432a757d75548b92649f7f962e743a726d2d1e",
+    "cc4e018fa3d269bfffa2b68df783c086911461c3ecf14506af7056d5a9b806ce",
+    "4473c7182c2f496f7c52def12a994ee9bc8c7e0e90e485deb7ae220d183fddf4"
+  ],
+  "telemetry_after": "0, GPU-006eb78c-23cb-f37d-eb7c-0ccb578b8f11, NVIDIA L20X, 57301 MiB, 0 %, 1980 MHz, 3201 MHz, 42, 129.69 W\n1, GPU-76ec3aee-7fec-b98c-562a-7697a4be04c7, NVIDIA L20X, 124 MiB, 100 %, 1980 MHz, 3201 MHz, 38, 140.07 W\n2, GPU-cbf66259-f4ab-0ede-1811-82037dde5924, NVIDIA L20X, 34827 MiB, 99 %, 1980 MHz, 3201 MHz, 46, 241.65 W\n3, GPU-c2bead55-8621-7076-336f-43e4722b6a57, NVIDIA L20X, 17079 MiB, 86 %, 1980 MHz, 3201 MHz, 43, 247.57 W\n4, GPU-3e893502-9769-d3ff-450d-2033b31bb63e, NVIDIA L20X, 17223 MiB, 99 %, 1980 MHz, 3201 MHz, 40, 240.59 W\n5, GPU-74686e20-1b86-e2b5-32e3-cee14db6d96c, NVIDIA L20X, 82728 MiB, 10 %, 1980 MHz, 3201 MHz, 38, 147.98 W\n6, GPU-46890c79-bf10-5b49-3d4a-a6b78f956122, NVIDIA L20X, 49105 MiB, 0 %, 1980 MHz, 3201 MHz, 35, 127.18 W\n7, GPU-0e488755-d8ed-b688-81e7-8e377dc10fd5, NVIDIA L20X, 17221 MiB, 98 %, 1980 MHz, 3201 MHz, 44, 256.50 W\n",
+  "complete": true
+}
