@@ -1,0 +1,52 @@
+{
+  "head": "d5f150212f6bfe2d9500f4b46cdc182e66006293",
+  "build_exit": 0,
+  "page": "2026/12/07/mixfusion.html",
+  "base_path": "/pages/vllm-project",
+  "metadata": {
+    "": "IE=edge",
+    "viewport": "width=device-width, initial-scale=1",
+    "generator": "Jekyll v3.10.0",
+    "og:title": "MixFusion in vLLM-Omni: Early Results for Mixed-Resolution Batching",
+    "author": "Yunyang Deng",
+    "og:locale": "en_US",
+    "description": "vLLM is a fast and easy-to-use library for LLM inference and serving.",
+    "og:description": "vLLM is a fast and easy-to-use library for LLM inference and serving.",
+    "og:url": "https://vllm-project.github.io/pages/vllm-project/2026/12/07/mixfusion.html",
+    "og:site_name": "vLLM Blog",
+    "og:image": "https://vllm-project.github.io/pages/vllm-project/assets/figures/mixfusion/overview.png",
+    "og:type": "article",
+    "article:published_time": "2026-12-07T08:00:00+08:00",
+    "twitter:card": "summary_large_image",
+    "twitter:image": "https://vllm-project.github.io/pages/vllm-project/assets/figures/mixfusion/overview.png",
+    "twitter:title": "MixFusion in vLLM-Omni: Early Results for Mixed-Resolution Batching"
+  },
+  "body_figures": [
+    "/assets/figures/mixfusion/batching-problem.svg",
+    "/assets/figures/mixfusion/overview.svg",
+    "/assets/figures/mixfusion/design.svg",
+    "/assets/figures/mixfusion/fresh-execution.svg",
+    "/assets/figures/mixfusion/fresh-serving.svg",
+    "/assets/figures/mixfusion/quality-pairs.webp",
+    "/assets/figures/mixfusion/extended-validation.svg",
+    "/assets/figures/mixfusion/a100-toggle.svg"
+  ],
+  "external_assets": [
+    "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css",
+    "https://www.googletagmanager.com/gtag/js?id=G-9C5R3JR3QS"
+  ],
+  "asset_sha256": {
+    "2026/12/07/mixfusion.html": "550392d4c77592da2bb6c8da4b3954f085fbea490917ddbdea300fd2ab29224e",
+    "assets/css/style.css": "958fd9b9a7e274362fe5843ce9ab6a1536e1a3f5f7f5ead01c2664cf93e68997",
+    "assets/figures/mixfusion/a100-toggle.svg": "d71bc2278543792b4ba5c58902432586dccc0e1245992db072783d37bb003dd0",
+    "assets/figures/mixfusion/batching-problem.svg": "939afb46c219b554cd09e2b6211d8aefd317d2f1a4c706bd314140d68e4d342f",
+    "assets/figures/mixfusion/design.svg": "bc22c6b32a2234fc3707010f4d55e1698f361b57ac9e83cd3571d709a64852ac",
+    "assets/figures/mixfusion/extended-validation.svg": "9b8a30f7606a2851f2c4e1edb4d17b58c3429d87bdb1456127c72fa22537a8ea",
+    "assets/figures/mixfusion/fresh-execution.svg": "cf9a9f8783b33b994d08db6578be03c252c0dc711248d2d836a3f4dc8693173d",
+    "assets/figures/mixfusion/fresh-serving.svg": "816fa5d84f21ed1bdbbc941e8d152b55275528b2177cc98aff2cd4579660179a",
+    "assets/figures/mixfusion/measurement-data.zip": "4672bd64e507173c14d47ba80c04f8ff7c540988ae38f11dbc6c68a5e59c4c9b",
+    "assets/figures/mixfusion/overview.png": "81ff5151d4c5059251c2e200aa2bed618b9457a5d34c1eb8d2193cf4c4954c1e",
+    "assets/figures/mixfusion/overview.svg": "500b2f26b9fe11469202d2cbf68c5a3d4d44c2ae75632de64391b11af5326801",
+    "assets/figures/mixfusion/quality-pairs.webp": "ee6c23013cda06baecdbf4d25358a52de86603d098dac7b0709168868f5e2520"
+  }
+}

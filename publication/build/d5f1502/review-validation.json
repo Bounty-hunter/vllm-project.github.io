@@ -1,0 +1,26 @@
+{
+  "base_head": "a99686e7f77e6623d2d47e8b174db2eebfb43461",
+  "head": "d5f150212f6bfe2d9500f4b46cdc182e66006293",
+  "result": "passed",
+  "documents": {
+    "en": {
+      "tables_unchanged": 14,
+      "figures_unchanged": 8,
+      "runnable_examples_unchanged": 2,
+      "anchors": 15,
+      "approximate_prose_words": {
+        "before": 6909,
+        "after": 6688
+      }
+    }
+  },
+  "measurement_package": {
+    "bytes": 319344,
+    "sha256": "4672bd64e507173c14d47ba80c04f8ff7c540988ae38f11dbc6c68a5e59c4c9b",
+    "original_json_files": 20,
+    "protocol_files": 1,
+    "all_original_bytes_match": true,
+    "contains_executable_scripts": false
+  },
+  "scope": "Editorial/data-packaging revision; original measurements and figures unchanged; no GPU reruns."
+}
