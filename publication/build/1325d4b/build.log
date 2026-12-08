@@ -1,0 +1,35 @@
+From /data/dyy/codex-runs/mixfusion-blog-build-20261207/mixfusion-blog-ascend.bundle
+ * branch            HEAD       -> FETCH_HEAD
+Warning: you are leaving 16 commits behind, not connected to
+any of your branches:
+
+  a75ea28 Connect MixFusion design choices and serving tradeoffs
+  d1fb0f2 Revert "Refocus MixFusion article on results and serving tradeoffs"
+  e38fb75 Refocus MixFusion article on results and serving tradeoffs
+  5010b2d Credit all four MixFusion blog authors
+ ... and 12 more.
+
+If you want to keep them by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> a75ea28
+
+HEAD is now at 1325d4b Add Ascend measurements and streamline the MixFusion article
+1325d4ba7827a0ecf56b34303d8df5ffb7f94f8d
+ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]
+4.1.1
+jekyll 3.10.0
+Checked 186 blog post(s) for required summary and hero image metadata.
+Configuration file: /data/dyy/codex-runs/mixfusion-blog-build-20261207/site/_config.yml
+To use retry middleware with Faraday v2.0+, install `faraday-retry` gem
+            Source: /data/dyy/codex-runs/mixfusion-blog-build-20261207/site
+       Destination: /data/dyy/codex-runs/mixfusion-blog-build-20261207/site/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating...
+      Remote Theme: Using theme jekyll/minima
+   GitHub Metadata: No GitHub API authentication could be found. Some fields may be missing or have incorrect data.
+              GFMA: Converted admonitions in 28 file(s).
+       Jekyll Feed: Generating feed for posts
+              GFMA: Injecting admonition CSS in 28 page(s).
+                    done in 43.515 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.
