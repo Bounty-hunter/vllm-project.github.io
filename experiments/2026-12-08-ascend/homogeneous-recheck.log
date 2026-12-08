@@ -1,0 +1,32 @@
+allocated_devices=6
+[W1208 12:02:43.019138195 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[npu] contiguous KV patch not applied: No module named 'vllm_ascend.worker.v1'
+FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[rank0]:[W1208 12:03:07.654039718 NPUCachingAllocator.cpp:204] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]
+Loading weights:   5%|▌         | 40/729 [00:00<00:02, 343.78it/s]
+Loading weights:  14%|█▍        | 101/729 [00:00<00:01, 484.03it/s]
+Loading weights:  22%|██▏       | 160/729 [00:00<00:01, 522.05it/s]
+Loading weights:  30%|██▉       | 217/729 [00:00<00:00, 540.06it/s]
+Loading weights:  37%|███▋      | 272/729 [00:00<00:00, 530.83it/s]
+Loading weights:  49%|████▉     | 360/729 [00:00<00:00, 645.68it/s]
+Loading weights:  82%|████████▏ | 599/729 [00:00<00:00, 1202.04it/s]
+Loading weights: 100%|██████████| 729/729 [00:00<00:00, 926.07it/s]
+loaded 2293 parameters; Ascend910B1
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/utils/storage.py:55: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  if self.device.type != 'cpu':
+homogeneous {'dense': {'milliseconds': [1610.0028450600803, 1609.4078891910613, 1610.295851714909, 1609.184902627021, 1610.6146899983287, 1609.269524924457, 1610.1372865960002, 1609.7930986434221, 1610.454685986042, 1609.494921285659, 1610.3292130865157, 1609.5711132511497], 'median_ms': 1609.8979718517512, 'peak_allocated_bytes': 57343002112}, 'mixfusion': {'milliseconds': [2068.610437680036, 2061.44404085353, 2066.9194338843226, 2065.7593929208815, 2058.128545060754, 2055.7549316436052, 2066.47399161011, 2073.0833536945283, 2052.8796571306884, 2073.350601363927, 2075.3563037142158, 2079.591453075409], 'median_ms': 2066.696712747216, 'peak_allocated_bytes': 57515590656}}
+validation complete

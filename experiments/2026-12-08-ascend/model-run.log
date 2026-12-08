@@ -1,0 +1,88 @@
+allocated_devices=6
+[W1208 11:46:11.633539024 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[npu] contiguous KV patch not applied: No module named 'vllm_ascend.worker.v1'
+FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[rank0]:[W1208 11:46:36.303328855 NPUCachingAllocator.cpp:204] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/729 [00:00<08:47,  1.38it/s]
+Loading weights:   7%|▋         | 53/729 [00:00<00:08, 83.87it/s]
+Loading weights:  11%|█         | 79/729 [00:01<00:07, 91.39it/s]
+Loading weights:  13%|█▎        | 98/729 [00:01<00:06, 102.47it/s]
+Loading weights:  16%|█▌        | 115/729 [00:01<00:07, 81.93it/s]
+Loading weights:  19%|█▊        | 136/729 [00:01<00:06, 91.59it/s]
+Loading weights:  20%|██        | 149/729 [00:01<00:06, 94.50it/s]
+Loading weights:  22%|██▏       | 162/729 [00:01<00:05, 96.99it/s]
+Loading weights:  25%|██▌       | 184/729 [00:02<00:05, 104.60it/s]
+Loading weights:  27%|██▋       | 197/729 [00:02<00:05, 105.70it/s]
+Loading weights:  29%|██▉       | 210/729 [00:02<00:04, 106.47it/s]
+Loading weights:  32%|███▏      | 232/729 [00:02<00:04, 112.62it/s]
+Loading weights:  34%|███▎      | 245/729 [00:02<00:04, 110.82it/s]
+Loading weights:  35%|███▌      | 258/729 [00:02<00:04, 109.16it/s]
+Loading weights:  38%|███▊      | 280/729 [00:02<00:03, 114.22it/s]
+Loading weights:  40%|████      | 293/729 [00:03<00:03, 111.66it/s]
+Loading weights:  42%|████▏     | 306/729 [00:03<00:03, 110.93it/s]
+Loading weights:  45%|████▍     | 328/729 [00:03<00:03, 117.53it/s]
+Loading weights:  57%|█████▋    | 419/729 [00:03<00:01, 297.18it/s]
+Loading weights:  71%|███████   | 517/729 [00:03<00:00, 463.93it/s]
+Loading weights:  84%|████████▍ | 614/729 [00:03<00:00, 594.82it/s]
+Loading weights:  97%|█████████▋| 709/729 [00:03<00:00, 688.58it/s]
+Loading weights: 100%|██████████| 729/729 [00:03<00:00, 189.57it/s]
+loaded 2293 parameters; Ascend910B1
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/utils/storage.py:55: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  if self.device.type != 'cpu':
+mixed {'dense': {'milliseconds': [2642.2950667329133, 2662.240096833557, 2615.2769029140472, 2659.697500988841, 2617.633124347776, 2645.673434715718, 2658.7210749275982, 2679.4020240195096], 'median_ms': 2652.197254821658, 'peak_allocated_bytes': 56834382848}, 'mixfusion': {'milliseconds': [2501.5356368385255, 2504.663839004934, 2502.588444855064, 2501.8147150985897, 2495.800208300352, 2500.112670008093, 2506.9417683407664, 2507.7653201296926], 'median_ms': 2502.201579976827, 'peak_allocated_bytes': 57530394112}}
+mixed step 0 max relative noise error 0.017989836633205414
+mixed step 1 max relative noise error 0.028033901005983353
+mixed step 2 max relative noise error 0.038570959120988846
+mixed step 3 max relative noise error 0.0410747267305851
+mixed step 4 max relative noise error 0.03606952354311943
+mixed step 5 max relative noise error 0.04251217469573021
+mixed step 6 max relative noise error 0.05043341591954231
+mixed step 7 max relative noise error 0.05428556725382805
+mixed step 8 max relative noise error 0.06122145056724548
+mixed step 9 max relative noise error 0.06729800254106522
+mixed step 10 max relative noise error 0.07335364073514938
+mixed step 11 max relative noise error 0.08537615090608597
+mixed step 12 max relative noise error 0.09422877430915833
+mixed step 13 max relative noise error 0.09601985663175583
+mixed step 14 max relative noise error 0.10382584482431412
+mixed step 15 max relative noise error 0.11075296252965927
+mixed step 16 max relative noise error 0.11773208528757095
+mixed step 17 max relative noise error 0.1293109506368637
+mixed step 18 max relative noise error 0.15248055756092072
+mixed step 19 max relative noise error 0.29417550563812256
+homogeneous {'dense': {'milliseconds': [1608.5932203568518, 1609.1581056825817, 1608.8411468081176, 1609.8970351740718, 1608.9759608730674, 1609.6521578729153, 1608.4893667139113, 1608.9198179543018], 'median_ms': 1608.9478894136846, 'peak_allocated_bytes': 57351915520}, 'mixfusion': {'milliseconds': [2047.6974970661104, 2046.0726139135659, 2050.0029660761356, 2041.5663858875632, 2044.819321949035, 2047.3120058886707, 2042.5217412412167, 2051.972407847643], 'median_ms': 2046.6923099011183, 'peak_allocated_bytes': 57524504064}}
+homogeneous step 0 max relative noise error 0.019072599709033966
+homogeneous step 1 max relative noise error 0.024471668526530266
+homogeneous step 2 max relative noise error 0.02583906427025795
+homogeneous step 3 max relative noise error 0.03948080912232399
+homogeneous step 4 max relative noise error 0.0679449513554573
+homogeneous step 5 max relative noise error 0.07888713479042053
+homogeneous step 6 max relative noise error 0.08952008187770844
+homogeneous step 7 max relative noise error 0.12610876560211182
+homogeneous step 8 max relative noise error 0.131781667470932
+homogeneous step 9 max relative noise error 0.11930089443922043
+homogeneous step 10 max relative noise error 0.12577320635318756
+homogeneous step 11 max relative noise error 0.1309870183467865
+homogeneous step 12 max relative noise error 0.14177891612052917
+homogeneous step 13 max relative noise error 0.14360664784908295
+homogeneous step 14 max relative noise error 0.1475886106491089
+homogeneous step 15 max relative noise error 0.15956279635429382
+homogeneous step 16 max relative noise error 0.1688903123140335
+homogeneous step 17 max relative noise error 0.19524458050727844
+homogeneous step 18 max relative noise error 0.2518346309661865
+homogeneous step 19 max relative noise error 0.4185117185115814
+validation complete
