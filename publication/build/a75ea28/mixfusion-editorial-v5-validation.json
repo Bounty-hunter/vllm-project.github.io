@@ -1,0 +1,29 @@
+{
+  "base": "d1fb0f234840604d33c7c28688471981eb05e23d",
+  "head": "a75ea28f73684333a3bef6b09cd3765afe49a033",
+  "documents": {
+    "en": {
+      "headings_and_order_preserved": 39,
+      "tables_preserved": 16,
+      "figures_preserved": 9,
+      "code_blocks_preserved": 6,
+      "external_link_occurrences_preserved": 38,
+      "explicit_anchors": 17,
+      "related_work_preserved": true,
+      "metadata_preserved": true
+    },
+    "zh": {
+      "headings_and_order_preserved": 39,
+      "tables_preserved": 16,
+      "figures_preserved": 9,
+      "code_blocks_preserved": 6,
+      "external_link_occurrences_preserved": 38,
+      "explicit_anchors": 17,
+      "related_work_preserved": true,
+      "metadata_preserved": true
+    }
+  },
+  "measurement_zip_sha256": "f8f2505e4097c145af2d08bc3db58a970883a58923dd730d305cb3d6221f3570",
+  "result": "passed",
+  "scope": "Local narrative edits only. Original chapter order, tables, figures, code, source links, metadata and measurement bytes retained. No new GPU experiments."
+}
