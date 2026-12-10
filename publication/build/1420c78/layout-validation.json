@@ -1,0 +1,63 @@
+{
+  "head": "1420c789b31982f36c34e8d9e167741d57c4b1c8",
+  "scope": "Exact Jekyll HTML/CSS/assets; local server mounts generated base path. External analytics and icon CDN are stubbed. This is not the vllm.ai Vercel renderer.",
+  "checks": [
+    {
+      "label": "desktop",
+      "pageOverflow": false,
+      "author": "Yunyang Deng, Desen Sun, Yongxing Ren, Fuyin Wang",
+      "date": "2026-12-07T08:00:00+08:00",
+      "title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving | vLLM Blog",
+      "figureCount": 6,
+      "allImagesLoaded": true,
+      "tables": 6,
+      "workedExampleItems": 6,
+      "stylesheetLoaded": true,
+      "badAnchors": [],
+      "overflowElements": [],
+      "dataDownload": {
+        "status": 200,
+        "bytes": 4707619,
+        "sha256": "f8f2505e4097c145af2d08bc3db58a970883a58923dd730d305cb3d6221f3570",
+        "matchesBuiltAsset": true
+      },
+      "errors": [],
+      "failedLocalRequests": []
+    },
+    {
+      "label": "mobile",
+      "pageOverflow": false,
+      "author": "Yunyang Deng, Desen Sun, Yongxing Ren, Fuyin Wang",
+      "date": "2026-12-07T08:00:00+08:00",
+      "title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving | vLLM Blog",
+      "figureCount": 6,
+      "allImagesLoaded": true,
+      "tables": 6,
+      "workedExampleItems": 6,
+      "stylesheetLoaded": true,
+      "badAnchors": [],
+      "overflowElements": [
+        {
+          "tag": "CODE",
+          "text": "vllm serve Qwen/Qwen-Image --omni --port 8091 \\\n  --enable-mixfusion -"
+        },
+        {
+          "tag": "SPAN",
+          "text": "\\"
+        },
+        {
+          "tag": "SPAN",
+          "text": "--mixfusion-max-chunks"
+        }
+      ],
+      "dataDownload": {
+        "status": 200,
+        "bytes": 4707619,
+        "sha256": "f8f2505e4097c145af2d08bc3db58a970883a58923dd730d305cb3d6221f3570",
+        "matchesBuiltAsset": true
+      },
+      "errors": [],
+      "failedLocalRequests": []
+    }
+  ]
+}
