@@ -1,0 +1,94 @@
+{
+  "url": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog/2026-12-07-mixfusion",
+  "head": "2c7d5406bb28706aa01f61170cce577a54ce74dd",
+  "checks": [
+    {
+      "label": "desktop",
+      "title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving | vLLM Blog",
+      "h1": [
+        "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving"
+      ],
+      "pageOverflow": false,
+      "tables": 6,
+      "figures": [
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/batching-problem.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/overview.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/design.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/mechanism.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/fresh-serving.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/quality-pairs.webp",
+          "loaded": true
+        }
+      ],
+      "badAnchors": [],
+      "hasNewMeasurements": true,
+      "hasFix": true,
+      "downloadHref": "https://raw.githubusercontent.com/vllm-project/vllm-project.github.io/1420c789b31982f36c34e8d9e167741d57c4b1c8/assets/figures/mixfusion/ascend-measurements.zip",
+      "hasAuthors": true,
+      "errors": []
+    },
+    {
+      "label": "mobile",
+      "title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving | vLLM Blog",
+      "h1": [
+        "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving"
+      ],
+      "pageOverflow": false,
+      "tables": 6,
+      "figures": [
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/batching-problem.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/overview.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/design.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/mechanism.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/fresh-serving.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/quality-pairs.webp",
+          "loaded": true
+        }
+      ],
+      "badAnchors": [],
+      "hasNewMeasurements": true,
+      "hasFix": true,
+      "downloadHref": "https://raw.githubusercontent.com/vllm-project/vllm-project.github.io/1420c789b31982f36c34e8d9e167741d57c4b1c8/assets/figures/mixfusion/ascend-measurements.zip",
+      "hasAuthors": true,
+      "errors": []
+    }
+  ],
+  "download": {
+    "status": 200,
+    "bytes": 60371,
+    "sha256": "c5f4f29fde7f1db81ff354bd26486130a6e1184c3e84126edf48a636d5641350",
+    "matchesLocal": true
+  }
+}

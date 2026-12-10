@@ -1,0 +1,15 @@
+{
+  "baseline": {
+    "words": 8433,
+    "figures": 9,
+    "tables": 16,
+    "estimatedMinutes": 44.415
+  },
+  "revised": {
+    "words": 2589,
+    "figures": 6,
+    "tables": 6,
+    "estimatedMinutes": 14.445
+  },
+  "method": "All rendered English words, including captions, tables and code, at 200 words/minute; add 15 seconds per figure. An estimate, not a reader timing study."
+}

@@ -1,0 +1,10 @@
+{
+  "result": "passed",
+  "figures": 6,
+  "tables": 6,
+  "original_anchors_retained": 17,
+  "original_measurement_bytes_unchanged": true,
+  "ascend_measurement_checksums": "passed",
+  "en_zh_tables_code_links": "matched",
+  "matching_checkpoint_files": 27
+}

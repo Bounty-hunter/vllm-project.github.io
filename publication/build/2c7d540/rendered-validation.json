@@ -1,0 +1,49 @@
+{
+  "head": "2c7d5406bb28706aa01f61170cce577a54ce74dd",
+  "build_exit": 0,
+  "page": "2026/12/07/mixfusion.html",
+  "base_path": "/pages/vllm-project",
+  "metadata": {
+    "": "IE=edge",
+    "viewport": "width=device-width, initial-scale=1",
+    "generator": "Jekyll v3.10.0",
+    "og:title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving",
+    "author": "Yunyang Deng, Desen Sun, Yongxing Ren, Fuyin Wang",
+    "og:locale": "en_US",
+    "description": "MixFusion separates reusable mixed-resolution batching machinery from model adaptation in vLLM-Omni. We explain the shared abstractions and evaluate the current Qwen-Image integration.",
+    "og:description": "MixFusion separates reusable mixed-resolution batching machinery from model adaptation in vLLM-Omni. We explain the shared abstractions and evaluate the current Qwen-Image integration.",
+    "og:url": "https://vllm-project.github.io/pages/vllm-project/2026/12/07/mixfusion.html",
+    "og:site_name": "vLLM Blog",
+    "og:image": "https://vllm-project.github.io/pages/vllm-project/assets/figures/mixfusion/overview.png",
+    "og:type": "article",
+    "article:published_time": "2026-12-07T08:00:00+08:00",
+    "twitter:card": "summary_large_image",
+    "twitter:image": "https://vllm-project.github.io/pages/vllm-project/assets/figures/mixfusion/overview.png",
+    "twitter:title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving"
+  },
+  "body_figures": [
+    "/assets/figures/mixfusion/batching-problem.svg",
+    "/assets/figures/mixfusion/overview.svg",
+    "/assets/figures/mixfusion/design.svg",
+    "/assets/figures/mixfusion/mechanism.svg",
+    "/assets/figures/mixfusion/fresh-serving.svg",
+    "/assets/figures/mixfusion/quality-pairs.webp"
+  ],
+  "external_assets": [
+    "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css",
+    "https://www.googletagmanager.com/gtag/js?id=G-9C5R3JR3QS"
+  ],
+  "asset_sha256": {
+    "2026/12/07/mixfusion.html": "55de3e1232ae459398a80f9bf508f5f1bceba2c90667b159531b3a9ff0ea47f7",
+    "assets/css/style.css": "958fd9b9a7e274362fe5843ce9ab6a1536e1a3f5f7f5ead01c2664cf93e68997",
+    "assets/figures/mixfusion/ascend-measurements.zip": "c5f4f29fde7f1db81ff354bd26486130a6e1184c3e84126edf48a636d5641350",
+    "assets/figures/mixfusion/batching-problem.svg": "939afb46c219b554cd09e2b6211d8aefd317d2f1a4c706bd314140d68e4d342f",
+    "assets/figures/mixfusion/design.svg": "bc22c6b32a2234fc3707010f4d55e1698f361b57ac9e83cd3571d709a64852ac",
+    "assets/figures/mixfusion/fresh-serving.svg": "816fa5d84f21ed1bdbbc941e8d152b55275528b2177cc98aff2cd4579660179a",
+    "assets/figures/mixfusion/measurement-data.zip": "f8f2505e4097c145af2d08bc3db58a970883a58923dd730d305cb3d6221f3570",
+    "assets/figures/mixfusion/mechanism.svg": "b154cd76806873801a0586208faf566441362079316155de05c5f14febd36902",
+    "assets/figures/mixfusion/overview.png": "81ff5151d4c5059251c2e200aa2bed618b9457a5d34c1eb8d2193cf4c4954c1e",
+    "assets/figures/mixfusion/overview.svg": "500b2f26b9fe11469202d2cbf68c5a3d4d44c2ae75632de64391b11af5326801",
+    "assets/figures/mixfusion/quality-pairs.webp": "ee6c23013cda06baecdbf4d25358a52de86603d098dac7b0709168868f5e2520"
+  }
+}
