@@ -1,0 +1,195 @@
+{
+  "source": {
+    "baseline": "bb35947c6c629b495ed214e26d21544eaeec2761",
+    "fix_merge": "57b4214fb9aae8d5a247b56018e2dca410450aa5",
+    "scope": "Baseline git archive plus the two production files from merged PR #11865. Both are byte-identical to aa5ffcafb; two regression test files copied from aa5ffcafb. This is an isolated backport, not the full merged runtime.",
+    "sha256": {
+      "vllm_omni/diffusion/mixfusion/packed_attention.py": "b3b72fd79bd12e74bd32ff6475f72cd95b4b04f0b084c870383dc0d899677bc1",
+      "vllm_omni/diffusion/mixfusion/execution_plan.py": "b1f0d4a0d60acca986e3a45bd11300b2049101f251a763835e8f7aa71c516321",
+      "tests/diffusion/mixfusion/test_mixfusion_dense_attention.py": "c30c9e6438607186efd55d06a7f021ec3c4b08e7333df17917a570844130c49f",
+      "tests/diffusion/mixfusion/test_mixfusion_chunked.py": "fa38bb604af7a43014b915f56696d7b5d9d718c72d7b9d44e30ec05487006f95"
+    }
+  },
+  "cases": [
+    {
+      "baseline": {
+        "dense": {
+          "median_ms": 2658.271678490564,
+          "range_ms": [
+            2627.108001150191,
+            2668.4051170013845
+          ],
+          "peak_allocated_gib": 52.93114376068115
+        },
+        "mixfusion": {
+          "median_ms": 2494.5504216011614,
+          "range_ms": [
+            2481.9221268408,
+            2498.5308200120926
+          ],
+          "peak_allocated_gib": 53.579354763031006
+        }
+      },
+      "fixed": {
+        "dense": {
+          "median_ms": 2635.024450486526,
+          "range_ms": [
+            2576.683585997671,
+            2754.6309931203723
+          ],
+          "peak_allocated_gib": 52.93114376068115
+        },
+        "mixfusion": {
+          "median_ms": 2483.428130624816,
+          "range_ms": [
+            2452.609281986952,
+            2520.771987736225
+          ],
+          "peak_allocated_gib": 53.579354763031006
+        }
+      },
+      "name": "mixed",
+      "fixed_vs_ordinary_percent": -5.753127635446409,
+      "fixed_vs_baseline_mixfusion_percent": -0.4458635463943206,
+      "psnr_min_median_db": [
+        29.136902832738816,
+        35.93226416841783
+      ]
+    },
+    {
+      "baseline": {
+        "dense": {
+          "median_ms": 1615.3670204803348,
+          "range_ms": [
+            1614.7639397531748,
+            1616.492745000869
+          ],
+          "peak_allocated_gib": 53.41313362121582
+        },
+        "mixfusion": {
+          "median_ms": 2050.5066902842373,
+          "range_ms": [
+            2047.3263822495937,
+            2057.1692790836096
+          ],
+          "peak_allocated_gib": 53.57386922836304
+        }
+      },
+      "fixed": {
+        "dense": {
+          "median_ms": 1607.1566010359675,
+          "range_ms": [
+            1606.5006041899323,
+            1613.1187472492456
+          ],
+          "peak_allocated_gib": 53.413142681121826
+        },
+        "mixfusion": {
+          "median_ms": 1608.8510702829808,
+          "range_ms": [
+            1607.3751170188189,
+            1610.0878678262234
+          ],
+          "peak_allocated_gib": 53.41469764709473
+        }
+      },
+      "name": "homogeneous",
+      "fixed_vs_ordinary_percent": 0.10543274040133443,
+      "fixed_vs_baseline_mixfusion_percent": -21.538852913473548,
+      "psnr_min_median_db": [
+        25.464710784970098,
+        33.73687135595484
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "mixed-0-dense.png",
+      "sha256": "0121282c1e16c1e289b0bdf69e0148ce59d9dc4f7bb011075accab0899a1b6fa",
+      "baseline_match": true
+    },
+    {
+      "file": "mixed-0-mixfusion.png",
+      "sha256": "867aaecfe9fcfe7e6c6f122ac55e2650345e7329dfb1e1acc828deec15b6f770",
+      "baseline_match": true
+    },
+    {
+      "file": "mixed-1-dense.png",
+      "sha256": "28f5e07a1d8c1806b7715796a79e456714565c596003269163bd9c45ab6181e7",
+      "baseline_match": true
+    },
+    {
+      "file": "mixed-1-mixfusion.png",
+      "sha256": "fb2fe6adbb0cbcc475866974e7230bbd5d47f8e4d2a50ef424ac87339aeae677",
+      "baseline_match": true
+    },
+    {
+      "file": "mixed-2-dense.png",
+      "sha256": "a54a20066a66ee2fc624e394b1d8d95f3c6d5a8828ec8568667af4ff0f4b9ebe",
+      "baseline_match": true
+    },
+    {
+      "file": "mixed-2-mixfusion.png",
+      "sha256": "9fc49de4ebd6f83ec7efb650f5af75355320eacd83d20a6c25366250fc03f543",
+      "baseline_match": true
+    },
+    {
+      "file": "mixed-3-dense.png",
+      "sha256": "7bc8f2625191956410b2edb088a6658443b8657df9c548bba31ce5dea187ec58",
+      "baseline_match": true
+    },
+    {
+      "file": "mixed-3-mixfusion.png",
+      "sha256": "20b022eb70a0e041e75f91fc7efa37bdd5aca0fa537ca178be127c17fd263d73",
+      "baseline_match": true
+    },
+    {
+      "file": "homogeneous-0-dense.png",
+      "sha256": "43b3a81fd8bf063fe89997a8ddec29e03afd93f3689083fc56a0358079bd228d",
+      "baseline_match": true
+    },
+    {
+      "file": "homogeneous-0-mixfusion.png",
+      "sha256": "1a07f34dcd8a930bee2c311f89c1af90dc5b2eba6f8a4f5de71a20731b5e3eca",
+      "baseline_match": true
+    },
+    {
+      "file": "homogeneous-1-dense.png",
+      "sha256": "d93b0799f872208268d9f56c077244efce70acab2707de325001d5995bf6f983",
+      "baseline_match": true
+    },
+    {
+      "file": "homogeneous-1-mixfusion.png",
+      "sha256": "31731ed91275af1c04e1a1c8d861f095d7b55564030faa11f33db96fad962213",
+      "baseline_match": true
+    },
+    {
+      "file": "homogeneous-2-dense.png",
+      "sha256": "09e4440179b5599c9916747943fc94b5fbe8ac307d9075f98693325ce1e81820",
+      "baseline_match": true
+    },
+    {
+      "file": "homogeneous-2-mixfusion.png",
+      "sha256": "43271f892bd3faa6b10a15adc69372dbac14d76de123bf1b21a30d43cc178d8e",
+      "baseline_match": true
+    },
+    {
+      "file": "homogeneous-3-dense.png",
+      "sha256": "56aece4eed8b7d274e5f1e2da5bb86fb0aee020fd1fed1265f7af91be70d17d2",
+      "baseline_match": true
+    },
+    {
+      "file": "homogeneous-3-mixfusion.png",
+      "sha256": "ef62ad922eff1624fe56826587fbccd3c28350854a946bf64deb4312f9264b9e",
+      "baseline_match": true
+    }
+  ],
+  "compatibility": {
+    "initial_states_equal": true,
+    "per_step_error_records_equal": true,
+    "final_tensor_metadata_and_storage_bytes_equal": true,
+    "png_pixels_and_bytes_equal": true,
+    "images_per_revision": 16,
+    "latent_archives_per_revision": 8
+  }
+}

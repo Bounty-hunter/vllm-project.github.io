@@ -1,0 +1,22 @@
+{
+  "python": "3.12.13 (main, Nov 13 2026, 09:31:29) [GCC 11.4.0]",
+  "packages": {
+    "torch": "2.10.0+cpu",
+    "torch-npu": "2.10.0.post7",
+    "vllm": "0.34.0+empty",
+    "vllm-omni": "0.34.0+npu",
+    "diffusers": "0.42.0",
+    "mindiesd": "3.3.0"
+  },
+  "source": "/tmp/mixfusion-blog-fixed-20261210-r2/fixed-source/vllm_omni/__init__.py",
+  "visible_devices": "6",
+  "device": "Ascend910B1",
+  "properties": "_NPUDeviceProperties(name='Ascend910B1', total_memory=62420MB, cube_core_num=24, vector_core_num=48, uuid=00cc0800-d000-0000-0000-24f603f15d52, L2_cache_size=192MB)",
+  "memory_free_total": [
+    65013198848,
+    65452113920
+  ],
+  "test_sum": 8.0,
+  "multi_doc_varlen": false,
+  "supports_mask": true
+}

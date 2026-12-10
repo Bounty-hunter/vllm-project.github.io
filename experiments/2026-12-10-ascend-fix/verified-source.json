@@ -1,0 +1,9 @@
+{
+  "fixed_files_verified": true,
+  "sha256": {
+    "vllm_omni/diffusion/mixfusion/packed_attention.py": "b3b72fd79bd12e74bd32ff6475f72cd95b4b04f0b084c870383dc0d899677bc1",
+    "vllm_omni/diffusion/mixfusion/execution_plan.py": "b1f0d4a0d60acca986e3a45bd11300b2049101f251a763835e8f7aa71c516321",
+    "tests/diffusion/mixfusion/test_mixfusion_dense_attention.py": "c30c9e6438607186efd55d06a7f021ec3c4b08e7333df17917a570844130c49f",
+    "tests/diffusion/mixfusion/test_mixfusion_chunked.py": "fa38bb604af7a43014b915f56696d7b5d9d718c72d7b9d44e30ec05487006f95"
+  }
+}

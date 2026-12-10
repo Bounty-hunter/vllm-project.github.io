@@ -1,0 +1,211 @@
+allocated_devices=6
+[W1210 12:06:33.956070685 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[npu] contiguous KV patch not applied: No module named 'vllm_ascend.worker.v1'
+[W1210 12:06:54.248059844 NPUCachingAllocator.cpp:204] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
+{
+  "python": "3.12.13 (main, Nov 13 2026, 09:31:29) [GCC 11.4.0]",
+  "packages": {
+    "torch": "2.10.0+cpu",
+    "torch-npu": "2.10.0.post7",
+    "vllm": "0.34.0+empty",
+    "vllm-omni": "0.34.0+npu",
+    "diffusers": "0.42.0",
+    "mindiesd": "3.3.0"
+  },
+  "source": "/tmp/mixfusion-blog-fixed-20261210/fixed-source/vllm_omni/__init__.py",
+  "visible_devices": "6",
+  "device": "Ascend910B1",
+  "properties": "_NPUDeviceProperties(name='Ascend910B1', total_memory=62420MB, cube_core_num=24, vector_core_num=48, uuid=00cc0800-d000-0000-0000-24f603f15d52, L2_cache_size=192MB)",
+  "memory_free_total": [
+    65013768192,
+    65452113920
+  ],
+  "test_sum": 8.0,
+  "multi_doc_varlen": false,
+  "supports_mask": true
+}
+........................................................................ [ 29%]
+........................................................................ [ 59%]
+........................................................................ [ 88%]
+...........................                                              [100%]
+=============================== warnings summary ===============================
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/torch/jit/_script.py:362: 14 warnings
+  /usr/local/python3.12.13/lib/python3.12/site-packages/torch/jit/_script.py:362: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+243 passed, 17 warnings in 7.43s
+[W1210 12:07:45.933284065 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[npu] contiguous KV patch not applied: No module named 'vllm_ascend.worker.v1'
+FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[rank0]:[W1210 12:08:09.789536444 NPUCachingAllocator.cpp:204] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/729 [00:00<08:44,  1.39it/s]
+Loading weights:   7%|▋         | 53/729 [00:00<00:07, 85.74it/s]
+Loading weights:  11%|█         | 81/729 [00:01<00:06, 104.03it/s]
+Loading weights:  14%|█▍        | 103/729 [00:01<00:06, 95.33it/s]
+Loading weights:  16%|█▋        | 120/729 [00:01<00:06, 99.76it/s]
+Loading weights:  19%|█▊        | 136/729 [00:01<00:06, 95.29it/s]
+Loading weights:  20%|██        | 149/729 [00:01<00:06, 93.17it/s]
+Loading weights:  22%|██▏       | 162/729 [00:01<00:06, 90.41it/s]
+Loading weights:  25%|██▌       | 184/729 [00:02<00:05, 95.31it/s]
+Loading weights:  27%|██▋       | 197/729 [00:02<00:05, 95.81it/s]
+Loading weights:  29%|██▉       | 210/729 [00:02<00:05, 95.78it/s]
+Loading weights:  32%|███▏      | 232/729 [00:02<00:05, 98.75it/s]
+Loading weights:  34%|███▎      | 245/729 [00:02<00:05, 94.57it/s]
+Loading weights:  35%|███▌      | 257/729 [00:02<00:04, 97.16it/s]
+Loading weights:  37%|███▋      | 268/729 [00:03<00:04, 96.41it/s]
+Loading weights:  38%|███▊      | 280/729 [00:03<00:05, 89.05it/s]
+Loading weights:  40%|████      | 292/729 [00:03<00:04, 91.97it/s]
+Loading weights:  42%|████▏     | 304/729 [00:03<00:05, 83.67it/s]
+Loading weights:  43%|████▎     | 317/729 [00:03<00:04, 88.66it/s]
+Loading weights:  45%|████▍     | 328/729 [00:03<00:04, 90.76it/s]
+Loading weights:  57%|█████▋    | 415/729 [00:03<00:01, 273.72it/s]
+Loading weights:  67%|██████▋   | 487/729 [00:03<00:00, 382.43it/s]
+Loading weights:  78%|███████▊  | 571/729 [00:04<00:00, 491.39it/s]
+Loading weights:  88%|████████▊ | 643/729 [00:04<00:00, 546.11it/s]
+Loading weights:  98%|█████████▊| 715/729 [00:04<00:00, 582.94it/s]
+Loading weights: 100%|██████████| 729/729 [00:04<00:00, 170.10it/s]
+loaded 2293 parameters; Ascend910B1
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/utils/storage.py:55: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  if self.device.type != 'cpu':
+mixed {'dense': {'milliseconds': [2631.9160917773843, 2645.4796558246017, 2625.8910950273275, 2642.950539942831, 2632.0667760446668, 2650.261069647968, 2638.4772937744856, 2657.769266050309], 'median_ms': 2640.713916858658, 'peak_allocated_bytes': 56834382848}, 'mixfusion': {'milliseconds': [2491.1870849318802, 2502.39514792338, 2498.645610176027, 2493.319990579039, 2504.920163191855, 2502.2073220461607, 2503.0963253229856, 2503.7842127494514], 'median_ms': 2502.3012349847704, 'peak_allocated_bytes': 57530394112}}
+mixed step 0 max relative noise error 0.017989836633205414
+mixed step 1 max relative noise error 0.028033901005983353
+mixed step 2 max relative noise error 0.038570959120988846
+mixed step 3 max relative noise error 0.0410747267305851
+mixed step 4 max relative noise error 0.03606952354311943
+mixed step 5 max relative noise error 0.04251217469573021
+mixed step 6 max relative noise error 0.05043341591954231
+mixed step 7 max relative noise error 0.05428556725382805
+mixed step 8 max relative noise error 0.06122145056724548
+mixed step 9 max relative noise error 0.06729800254106522
+mixed step 10 max relative noise error 0.07335364073514938
+mixed step 11 max relative noise error 0.08537615090608597
+mixed step 12 max relative noise error 0.09422877430915833
+mixed step 13 max relative noise error 0.09601985663175583
+mixed step 14 max relative noise error 0.10382584482431412
+mixed step 15 max relative noise error 0.11075296252965927
+mixed step 16 max relative noise error 0.11773208528757095
+mixed step 17 max relative noise error 0.1293109506368637
+mixed step 18 max relative noise error 0.15248055756092072
+mixed step 19 max relative noise error 0.29417550563812256
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/tmp/mixfusion-blog-fixed-20261210/probe.py", line 633, in <module>
+[rank0]:     main()
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+[rank0]:     return func(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/tmp/mixfusion-blog-fixed-20261210/probe.py", line 605, in main
+[rank0]:     got = pipeline.post_decode(a).output.float().cpu()
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/tmp/mixfusion-blog-fixed-20261210/fixed-source/vllm_omni/diffusion/models/qwen_image/pipeline_qwen_image.py", line 1056, in post_decode
+[rank0]:     return self._decode_latents(state.latents, height, width, output_type)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/tmp/mixfusion-blog-fixed-20261210/fixed-source/vllm_omni/diffusion/models/qwen_image/pipeline_qwen_image.py", line 971, in _decode_latents
+[rank0]:     image = self.vae.decode(latents, return_dict=False)[0][:, :, 0]
+[rank0]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/diffusers/utils/accelerate_utils.py", line 49, in wrapper
+[rank0]:     return method(self, *args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 885, in decode
+[rank0]:     decoded = self._decode(z).sample
+[rank0]:               ^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 854, in _decode
+[rank0]:     out = self.decoder(x[:, :, i : i + 1, :, :], feat_cache=self._feat_map, feat_idx=self._conv_idx)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 650, in forward
+[rank0]:     x = self.mid_block(x, feat_cache, feat_idx)
+[rank0]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 371, in forward
+[rank0]:     x = attn(x)
+[rank0]:         ^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_kl_qwenimage.py", line 319, in forward
+[rank0]:     qkv = self.to_qkv(x)
+[rank0]:           ^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 553, in forward
+[rank0]:     return self._conv_forward(input, self.weight, self.bias)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 548, in _conv_forward
+[rank0]:     return F.conv2d(
+[rank0]:            ^^^^^^^^^
+[rank0]: RuntimeError: SetPrecisionMode:../torch_npu/csrc/framework/LazyInitAclops.cpp:223 NPU function error: at_npu::native::AclSetCompileopt(aclCompileOpt::ACL_PRECISION_MODE, precision_mode), error code is 500001
+[rank0]: [ERROR] 2026-12-10-12:11:26 (PID:3054243, Device:0, RankID:-1) ERR00100 PTA call acl api failed
+[rank0]: [Error]: The internal ACL of the system is incorrect.
+[rank0]:         Rectify the fault based on the error information in the ascend log.
+[rank0]: [PID: 3054243] 2026-12-10-12:11:26.515.618 Environment_Error_Import_Python_Module_Failed(EC0010): Failed to import Python module ModuleNotFoundError: No module named 'tbe'.
+[rank0]:         Solution: Check that all required components are properly installed and the specified Python path matches the Python installation directory. If the path does not match the directory, run set_env.sh in the installation package.
+[rank0]: TraceBack (most recent call last):
+[rank0]:         AOE failed to call InitCannKB.[FUNC:Initialize][FILE:python_adapter_manager.cc][LINE:50]
+[rank0]:         Failed to initialize TeConfigInfo.[FUNC:TeInnerErrMessageReport][FILE:common_utils.cc][LINE:374]
+[rank0]:         [GraphOpt][InitializeInner][InitTbeFunc] Failed to init tbe.[FUNC:InitializeTeFusion][FILE:tbe_op_store_adapter.cc][LINE:1983]
+[rank0]:         [GraphOpt][InitializeInner][InitTeFusion]: Failed to initialize TeFusion.[FUNC:InitializeInner][FILE:tbe_op_store_adapter.cc][LINE:1950]
+[rank0]:         [SubGraphOpt][PreCompileOp][InitAdapter] InitializeAdapter adapter [tbe_op_adapter] failed! Ret [4294967295][FUNC:InitializeAdapter][FILE:op_store_adapter_manager.cc][LINE:80]
+[rank0]:         [SubGraphOpt][PreCompileOp][Init] Initialize op store adapter failed, OpsStoreName[tbe-custom].[FUNC:Initialize][FILE:op_store_adapter_manager.cc][LINE:121]
+[rank0]:         [FusionMngr][Init] Op store adapter manager init failed.[FUNC:Initialize][FILE:fusion_manager.cc][LINE:119]
+[rank0]:         PluginManager InvokeAll failed.[FUNC:Initialize][FILE:ops_kernel_manager.cc][LINE:98]
+[rank0]:         OpsManager initialize failed.[FUNC:InnerInitialize][FILE:gelib.cc][LINE:225]
+[rank0]:         GELib::InnerInitialize failed.[FUNC:Initialize][FILE:gelib.cc][LINE:163]
+[rank0]:         GEInitializeV2 failed.[FUNC:GEInitializeV2][FILE:ge_api_v2.cc][LINE:382]
+[rank0]:         GEInitializeV2 initialize failed.[FUNC:GEInitialize][FILE:ge_api.cc][LINE:223]
+[rank0]:         [Initialize][Ge]GEInitialize failed. ge result = 4294967295[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:138]
+[rank0]:         [Init][Compiler]Init compiler failed[FUNC:ReportInnerError][FILE:log_inner.cpp][LINE:123]
+[rank0]:         [Set][Options]OpCompileProcessor init failed![FUNC:ReportInnerError][FILE:log_inner.cpp][LINE:123]
+

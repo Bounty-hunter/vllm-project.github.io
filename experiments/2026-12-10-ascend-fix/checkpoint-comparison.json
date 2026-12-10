@@ -1,0 +1,137 @@
+[
+  {
+    "file": "scheduler/scheduler_config.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "text_encoder/config.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "text_encoder/generation_config.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "text_encoder/model-00001-of-00004.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "text_encoder/model-00002-of-00004.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "text_encoder/model-00003-of-00004.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "text_encoder/model-00004-of-00004.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "text_encoder/model.safetensors.index.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "tokenizer/added_tokens.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "tokenizer/chat_template.jinja",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "tokenizer/merges.txt",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "tokenizer/special_tokens_map.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "tokenizer/tokenizer_config.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "tokenizer/vocab.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/config.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/diffusion_pytorch_model-00001-of-00009.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/diffusion_pytorch_model-00002-of-00009.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/diffusion_pytorch_model-00003-of-00009.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/diffusion_pytorch_model-00004-of-00009.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/diffusion_pytorch_model-00005-of-00009.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/diffusion_pytorch_model-00006-of-00009.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/diffusion_pytorch_model-00007-of-00009.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/diffusion_pytorch_model-00008-of-00009.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/diffusion_pytorch_model-00009-of-00009.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "transformer/diffusion_pytorch_model.safetensors.index.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "vae/config.json",
+    "present": true,
+    "matches_h200_checkpoint": true
+  },
+  {
+    "file": "vae/diffusion_pytorch_model.safetensors",
+    "present": true,
+    "matches_h200_checkpoint": true
+  }
+]
