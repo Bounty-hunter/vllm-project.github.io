@@ -1,0 +1,29 @@
+{
+  "url": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog/2026-12-07-mixfusion",
+  "head": "ec9f006cfc1b09a0974ad3013ca3dc5184d6d78a",
+  "deployedHead": "ec9f006cfc1b09a0974ad3013ca3dc5184d6d78a",
+  "checks": [
+    {
+      "label": "desktop",
+      "tag": "H2",
+      "title": "Summary",
+      "paragraphs": [
+        "MixFusion lets compatible diffusion requests with different resolutions share a denoising step. It provides a reusable batching runtime, with Qwen-Image as the current model integration. We explain the design and report measurements on NVIDIA H200 and Ascend 910B1. MixFusion is disabled by default. The PPoPP 2026 paper covers a broader serving system.",
+        "In separate mixed four-image tests, MixFusion reduces denoising-step time by 13.7% on H200 and 5.8% on Ascend 910B1. The H200 HTTP test improves throughput by 5.9–6.6%, with smaller images finishing sooner and large-image latency increasing. The opportunity is traffic that ordinary batching fragments into small resolution groups. Uniform-resolution traffic gained no speed in our control. Visual-quality evaluation remains open."
+      ],
+      "pageOverflow": false,
+      "legacyAnchor": true
+    },
+    {
+      "label": "mobile",
+      "tag": "H2",
+      "title": "Summary",
+      "paragraphs": [
+        "MixFusion lets compatible diffusion requests with different resolutions share a denoising step. It provides a reusable batching runtime, with Qwen-Image as the current model integration. We explain the design and report measurements on NVIDIA H200 and Ascend 910B1. MixFusion is disabled by default. The PPoPP 2026 paper covers a broader serving system.",
+        "In separate mixed four-image tests, MixFusion reduces denoising-step time by 13.7% on H200 and 5.8% on Ascend 910B1. The H200 HTTP test improves throughput by 5.9–6.6%, with smaller images finishing sooner and large-image latency increasing. The opportunity is traffic that ordinary batching fragments into small resolution groups. Uniform-resolution traffic gained no speed in our control. Visual-quality evaluation remains open."
+      ],
+      "pageOverflow": false,
+      "legacyAnchor": true
+    }
+  ]
+}
