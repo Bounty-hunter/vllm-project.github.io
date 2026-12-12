@@ -1,0 +1,109 @@
+{
+  "url": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog/2026-12-07-mixfusion",
+  "head": "b0a003709fc313e3e20a43fc5532cb1bd04bc071",
+  "deployedHead": "b0a003709fc313e3e20a43fc5532cb1bd04bc071",
+  "checks": [
+    {
+      "label": "desktop",
+      "pageOverflow": false,
+      "tables": 6,
+      "figures": [
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/batching-problem.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/overview.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/design.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/mechanism.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/fresh-serving.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/quality-pairs.webp",
+          "loaded": true
+        }
+      ],
+      "headings": [
+        "Keep conditions and attention attached to each sample",
+        "Why chunks rather than padding or a flat stream?",
+        "Shared runtime, model adaptation and backend",
+        "The same layout on Ascend",
+        "Denoising-step performance",
+        "Why mixed batches run faster",
+        "Serving throughput and earlier admission",
+        "Numerical validation",
+        "H3-Image Day-0 Support: 4K in 0.87s with Vera Rubin",
+        "MAGI-2 Preview on vLLM-Omni: Bringing a 114B Audio-Video MoE DiT to Moore Threads MUSA with torchada",
+        "MiniMax H3 on vLLM-Omni: From System-Wide Optimization to Real-Time Serving with FastVideo’s FastH3"
+      ],
+      "badAnchors": [],
+      "notes": true,
+      "hasBenefits": true,
+      "hasMechanismEvidence": true,
+      "retainsLargeImageLatency": true,
+      "hasTestCode": true,
+      "errors": []
+    },
+    {
+      "label": "mobile",
+      "pageOverflow": false,
+      "tables": 6,
+      "figures": [
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/batching-problem.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/overview.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/design.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/mechanism.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/fresh-serving.svg",
+          "loaded": true
+        },
+        {
+          "src": "https://vllm-website-git-blog-preview-pr-446-inferact-inc.vercel.app/blog-assets/figures/mixfusion/quality-pairs.webp",
+          "loaded": true
+        }
+      ],
+      "headings": [
+        "Keep conditions and attention attached to each sample",
+        "Why chunks rather than padding or a flat stream?",
+        "Shared runtime, model adaptation and backend",
+        "The same layout on Ascend",
+        "Denoising-step performance",
+        "Why mixed batches run faster",
+        "Serving throughput and earlier admission",
+        "Numerical validation",
+        "H3-Image Day-0 Support: 4K in 0.87s with Vera Rubin",
+        "MAGI-2 Preview on vLLM-Omni: Bringing a 114B Audio-Video MoE DiT to Moore Threads MUSA with torchada",
+        "MiniMax H3 on vLLM-Omni: From System-Wide Optimization to Real-Time Serving with FastVideo’s FastH3"
+      ],
+      "badAnchors": [],
+      "notes": true,
+      "hasBenefits": true,
+      "hasMechanismEvidence": true,
+      "retainsLargeImageLatency": true,
+      "hasTestCode": true,
+      "errors": []
+    }
+  ]
+}

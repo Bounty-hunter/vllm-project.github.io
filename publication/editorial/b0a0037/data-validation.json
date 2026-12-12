@@ -1,0 +1,6 @@
+{
+  "all_six_tables_preserve_original_numbers": true,
+  "per_resolution_latency_tradeoff_preserved": true,
+  "detailed_accounting_and_scope_in_linked_notes": true,
+  "data_packages_unchanged_by_editorial_commit": true
+}
